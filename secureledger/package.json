@@ -1,0 +1,68 @@
+{
+  "name": "secureledger-plus-plus",
+  "version": "0.1.0",
+  "description": "Hybrid blockchain framework with T-ABE, DP budget ledger, and verifiable deletion",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test:unit && npm run test:integration",
+    "test:unit": "mocha 'tests/**/*.test.js' --timeout 10000",
+    "test:integration": "mocha 'tests/integration/**/*.test.js' --timeout 30000",
+    "test:e2e": "mocha 'tests/e2e/**/*.test.js' --timeout 60000",
+    "lint": "eslint '**/*.js' --fix",
+    "format": "prettier --write '**/*.{js,json,md}'",
+    "fabric:start": "./scripts/start-network.sh",
+    "fabric:stop": "./scripts/stop-network.sh",
+    "fabric:clean": "./scripts/clean-network.sh",
+    "chaincode:deploy": "./scripts/deploy-chaincode.sh",
+    "dkg:start": "cd dkg && go run server/main.go",
+    "dp:start": "cd dp && python oracle/server.py",
+    "ui:dev": "cd ui/webapp && npm run dev",
+    "ui:build": "cd ui/webapp && npm run build",
+    "cli": "node cli/tools/index.js"
+  },
+  "keywords": [
+    "blockchain",
+    "hyperledger-fabric",
+    "attribute-based-encryption",
+    "differential-privacy",
+    "zero-knowledge-proofs",
+    "distributed-key-generation",
+    "verifiable-deletion",
+    "privacy-preserving"
+  ],
+  "author": "VIT Research Team",
+  "license": "MIT",
+  "dependencies": {
+    "fabric-network": "^2.5.0",
+    "fabric-ca-client": "^2.5.0",
+    "ipfs-http-client": "^60.0.1",
+    "aws-sdk": "^2.1490.0",
+    "grpc": "^1.24.11",
+    "@grpc/grpc-js": "^1.9.13",
+    "@grpc/proto-loader": "^0.7.10",
+    "snarkjs": "^0.7.3",
+    "circomlib": "^2.0.5",
+    "express": "^4.18.2",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0",
+    "js-yaml": "^4.1.0",
+    "bn.js": "^5.2.1",
+    "elliptic": "^6.5.4",
+    "crypto-js": "^4.2.0",
+    "lodash": "^4.17.21",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "mocha": "^10.2.0",
+    "chai": "^4.3.10",
+    "sinon": "^17.0.1",
+    "eslint": "^8.54.0",
+    "prettier": "^3.1.0",
+    "nodemon": "^3.0.2",
+    "@types/node": "^20.10.4"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}

@@ -1,0 +1,91 @@
+# ========================================================================
+# SecureLedger++ .gitignore
+# ========================================================================
+
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+
+# Build outputs
+dist/
+build/
+*.tar.gz
+*.exe
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Fabric artifacts
+network/bin/
+network/config/
+network/organizations/
+network/system-genesis-block/
+network/channel-artifacts/
+network/chaincode-packages/
+*.block
+*.tx
+
+# Crypto material
+*.pem
+*.crt
+*.key
+msp/
+
+# Docker
+.docker/
+
+# ZK artifacts
+zk/circuits/*.r1cs
+zk/circuits/*.wasm
+zk/circuits/*.sym
+zk/proofs/*.zkey
+zk/proofs/*.wtns
+zk/proofs/powersOfTau*.ptau
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Compiled Go
+*.o
+*.a
+*.so
+go.sum
+
+# Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ABE keys
+abe/*.key
+abe/*.pub
+abe/*.msk
+
+# Database
+*.db
+*.sqlite
